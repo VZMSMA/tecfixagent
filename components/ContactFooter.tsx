@@ -80,10 +80,10 @@ export default function ContactFooter() {
 
             <div className="border-t border-zinc-900/50 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
               <span className="font-display text-xs tracking-widest text-slate-muted uppercase">
-                &copy; {new Date().getFullYear()} TecFixAgent. All Rights Reserved.
+                &copy; {new Date().getFullYear()} TecFixAgent. All Rights Reserved 2026.
               </span>
               <span className="font-display text-xs tracking-widest text-champagne uppercase">
-                Handcrafted Tech Luxury
+                Handcrafted Tech Luxury Consulting
               </span>
             </div>
           </div>
